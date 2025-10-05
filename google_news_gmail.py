@@ -1,7 +1,8 @@
 import poplib
 from email import parser
-
 from pyexpat.errors import messages
+
+# https://www.riverbankcomputing.com/static/Docs/PyQt6/
 
 pop_host='pop.gmail.com'
 pop_user= ''
@@ -23,6 +24,7 @@ for i in range(total_messages, 0, -1):
         print("Found email from:", sender)
         print("Subject:", msg['Subject'])
         print("Date:", msg['Date'])
+        print("Body", msg[])
 
 # Close connection
 mail.quit()
